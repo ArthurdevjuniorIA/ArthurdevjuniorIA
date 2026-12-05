@@ -30,6 +30,7 @@ class ArthurKaua:
         self.local = "Natal, RN 🇧🇷"
         self.foco = ["Backend Python", "APIs REST", "Algoritmos", "Automação"]
         self.mindset = "código limpo, validado e à prova de erro humano"
+        self.proposito = "Apenas o estudo liberta"
         self.status = "aberto a estágio / jovem aprendiz / júnior"
 
     def lema(self):
