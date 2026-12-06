@@ -65,8 +65,9 @@ Sou estudante de tecnologia em Natal, RN, com foco em **backend com Python**. Go
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 [Dados Livres](https://github.com/Projeto-Dados-Livres/Dados-Livres)
-<sub>[dadoslivres.org](https://dadoslivres.org) · Open source · GPLv3</sub>
+## 🌐 <a href="https://github.com/Projeto-Dados-Livres/Dados-Livres" target="_blank" rel="noopener noreferrer">Dados Livres</a></h3>
+<sub><a href="https://dadoslivres.org" target="_blank" rel="noopener noreferrer">dadoslivres.org</a> · Open source · GPLv3</sub>
+
 
 Plataforma livre para catalogar fontes de dados abertos e aplicações cívicas por colaboração coletiva, alinhada aos **ODS 10 e 16 da ONU**. Nasceu como projeto de pesquisa no IFRN.
 
