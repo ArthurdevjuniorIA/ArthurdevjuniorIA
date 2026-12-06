@@ -101,7 +101,7 @@ Sistema de gestão de frotas e distribuição de cargas.
 
 ### 🍕🍔🥤 [Site-Mixbite-Restaurante](https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante)
 
-O **MixBite**é um **projeto de portfólio** que simula a presença digital de um restaurante: página institucional, cardápio com 42 itens e uma página de carrinho. A marca reúne hambúrgueres, pizzas, pastéis e milk-shakes, além de bebidas e combos. O foco técnico é construir um site multipágina sem depender de frameworks, exercitando os fundamentos da web.
+O **MixBite** é um **projeto de portfólio** que simula a presença digital de um restaurante: página institucional, cardápio com 42 itens e uma página de carrinho. A marca reúne hambúrgueres, pizzas, pastéis e milk-shakes, além de bebidas e combos. O foco técnico é construir um site multipágina sem depender de frameworks, exercitando os fundamentos da web.
 
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
@@ -135,7 +135,7 @@ Front-end na prática: HTML semântico, CSS, lógica em JavaScript puro e manipu
 
 Ponteiros, alocação dinâmica, stack vs. heap, estruturas de dados do zero e POO, com **GDB** e **Valgrind**.
 
-<!-- 👉 [Ver repositório](COLOQUE_O_LINK_AQUI) -->
+(https://github.com/ArthurdevjuniorIA/Learning-C-and-C-)](https://github.com/ArthurdevjuniorIA/Learning-C-and-CPP)
 
 </details>
 
