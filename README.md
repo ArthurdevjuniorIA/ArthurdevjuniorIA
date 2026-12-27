@@ -39,10 +39,33 @@ class ArthurKaua:
 
 Sou estudante de tecnologia em Natal, RN, com foco em **backend com Python**. Gosto de transformar regras de negócio em código limpo e validado: travas de segurança, cálculos automatizados e sistemas que evitam erro humano.
 
-- 🤝 Contribuo com um projeto **open source real**, o [Dados Livres](https://dadoslivres.org), e trabalho em equipe usando Git, Pull Requests e code review.
+- 🤝 Contribuo com um projeto **open source real**, a documentação do [Dados Livres](https://dadoslivres.org), e trabalho em equipe usando Git, Pull Requests e code review.
 - 🧠 Estudo algoritmos e estruturas de dados (OBI) e fundamentos de computação em C/C++.
 - 🌐 Tenho base em front-end (HTML, CSS, JavaScript) para integrar com os serviços que construo.
 - 📈 Atividade constante no GitHub desde junho, com contribuições em projetos de organizações como [Projeto-Dados-Livres](https://github.com/Projeto-Dados-Livres) e [First Contributions](https://github.com/firstcontributions).
+
+---
+
+## 🎓 Formação
+
+| | |
+|:--|:--|
+| **Situação** | Estudante de tecnologia |
+| **Estudo complementar** | CS50x (Harvard), em andamento |
+| **Preparação** | Algoritmos e estruturas de dados (OBI) |
+
+<!-- Acrescente na tabela: curso, instituição, previsão de conclusão e nível de inglês. -->
+
+---
+
+## 💼 O que busco
+
+- **Vagas:** estágio, jovem aprendiz ou júnior em desenvolvimento backend.
+- **Onde:** Natal, RN.
+- **O que ofereço:** base em Python e front-end, Git com Pull Requests e vontade de aprender.
+- **O que quero desenvolver:** APIs REST, bancos de dados e testes automatizados.
+
+<!-- Acrescente: disponibilidade de horário e modalidade (presencial, híbrido ou remoto). -->
 
 ---
 
@@ -50,13 +73,18 @@ Sou estudante de tecnologia em Natal, RN, com foco em **backend com Python**. Go
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,flask,fastapi,postgres,js,html,css,bootstrap&theme=dark" alt="Backend e frontend" />
-<br/>
-<img src="https://skillicons.dev/icons?i=c,cpp,docker,git,github,linux,vscode&theme=dark" alt="Baixo nível e ferramentas" />
+**Uso nos meus projetos**
+
+<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode&theme=dark" alt="Python, JavaScript, HTML, CSS, Git, GitHub e VS Code" />
+
+**Estudando**
+
+<img src="https://skillicons.dev/icons?i=flask,fastapi,postgres,bootstrap,c,cpp,docker,linux&theme=dark" alt="Flask, FastAPI, PostgreSQL, Bootstrap, C, C++, Docker e Linux" />
 
 </div>
 
 <br/>
+
 ---
 
 ## 🔨 Projetos em destaque
@@ -65,11 +93,13 @@ Sou estudante de tecnologia em Natal, RN, com foco em **backend com Python**. Go
 <tr>
 <td width="50%" valign="top">
 
-## 🌐 <a href="https://github.com/Projeto-Dados-Livres/Dados-Livres" target="_blank" rel="noopener noreferrer">Dados Livres</a></h3>
+### 🌐 <a href="https://github.com/Projeto-Dados-Livres/Dados-Livres" target="_blank" rel="noopener noreferrer">Dados Livres</a>
 <sub><a href="https://dadoslivres.org" target="_blank" rel="noopener noreferrer">dadoslivres.org</a> · Open source · GPLv3</sub>
 
 
 Plataforma livre para catalogar fontes de dados abertos e aplicações cívicas por colaboração coletiva, alinhada aos **ODS 10 e 16 da ONU**. Nasceu como projeto de pesquisa no IFRN.
+
+**Minha contribuição:** melhorias na documentação, como instruções de contribuição, correção de links e do endereço de clonagem, via Git.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
@@ -82,17 +112,15 @@ Plataforma livre para catalogar fontes de dados abertos e aplicações cívicas 
 ### 🚚 [GlobalMove Logística](https://github.com/ArthurdevjuniorIA/Sistema-de-gestao-de-frota-e-logistica)
 <sub>Gestão de frotas · Arquitetura modular em camadas</sub>
 
-Sistema de gestão de frotas e distribuição de cargas.
+Sistema de linha de comando para gestão de frotas e distribuição de cargas.
 
-- 🔒 **Trava operacional:** bloqueia sobrecarga e veículos em rota ou manutenção
-- ⛽ **Calculadora de viagem:** combustível por distância, consumo e preço do dia
-- 🪪 **Cadastro por placa:** furgão, caminhão leve e carreta
+- 🚛 **Em implementação:** cadastro e consulta de veículos e motoristas
+- 🔒 **Planejado:** trava contra sobrecarga e veículos indisponíveis
+- ⛽ **Planejado:** cálculo de combustível por viagem
 
-<img src="https://img.shields.io/badge/Fase_1-Conclu%C3%ADda-22C55E?style=flat-square" />
-<img src="https://img.shields.io/badge/Fase_2-API_FastAPI-F59E0B?style=flat-square" />
+<img src="https://img.shields.io/badge/Fase_1-Em_desenvolvimento-F59E0B?style=flat-square" />
+<img src="https://img.shields.io/badge/Fase_2-API_planejada-6B7280?style=flat-square" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
 
 </td>
 </tr>
@@ -102,6 +130,8 @@ Sistema de gestão de frotas e distribuição de cargas.
 ### 🍕🍔🥤 [Site-Mixbite-Restaurante](https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante)
 
 O **MixBite** é um **projeto de portfólio** que simula a presença digital de um restaurante: página institucional, cardápio com 42 itens e uma página de carrinho. A marca reúne hambúrgueres, pizzas, pastéis e milk-shakes, além de bebidas e combos. O foco técnico é construir um site multipágina sem depender de frameworks, exercitando os fundamentos da web e tendo futuras melhorias.
+
+👉 [Ver o site ao vivo](https://arthurdevjunioria.github.io/MixBite/)
 
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
@@ -133,9 +163,9 @@ Front-end na prática: HTML semântico, CSS, lógica em JavaScript puro e manipu
 <summary><b>⚙️ Jornada em C e C++</b> &nbsp;·&nbsp; clique para abrir</summary>
 <br/>
 
-Ponteiros, alocação dinâmica, stack vs. heap, estruturas de dados do zero e POO, com **GDB** e **Valgrind**.
+Começando pelos fundamentos da linguagem C. No roteiro: ponteiros, alocação dinâmica, estruturas de dados e POO em C++.
 
-(https://github.com/ArthurdevjuniorIA/Learning-C-and-C-)](https://github.com/ArthurdevjuniorIA/Learning-C-and-CPP)
+👉 [Ver repositório](https://github.com/ArthurdevjuniorIA/Learning-C-and-CPP)
 
 </details>
 
@@ -153,9 +183,9 @@ CS50x (Harvard) · Nand2Tetris · *C Programming: A Modern Approach* (K. N. King
 
 | | Foco | O que significa na prática |
 |:-:|:--|:--|
-| ⚙️ | **Backend e APIs** | Regras de negócio em camadas, validações rigorosas, APIs REST com Flask/FastAPI |
-| ✅ | **Qualidade de código** | Testes automatizados, código modular e documentação clara |
-| 🤝 | **Colaboração profissional** | Git flow, Pull Requests, code review e commits semânticos |
+| ⚙️ | **Backend e APIs** | Regras de negócio e validações, estudo de APIs REST com Flask/FastAPI |
+| ✅ | **Qualidade de código** | Aprendendo testes automatizados, código modular e documentação clara |
+| 🤝 | **Colaboração profissional** | Git, Pull Requests, code review e commits semânticos |
 | 🧮 | **Algoritmos e estruturas de dados** | Problemas de competição (OBI), listas, pilhas, filas e árvores |
 | 🖥️ | **Fundamentos de computação** | Gestão de memória e como o código interage com o sistema operacional |
 
